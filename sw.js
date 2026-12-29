@@ -1,4 +1,4 @@
-const CACHE = 'upz-cikkid-v8';
+const CACHE = 'upz-cikkid-v9';
 self.addEventListener('install', () => self.skipWaiting());
 self.addEventListener('activate', e => e.waitUntil(self.clients.claim()));
 // utamakan jaringan, pakai simpanan saat offline
