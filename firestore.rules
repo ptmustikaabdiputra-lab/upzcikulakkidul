@@ -1,0 +1,35 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function peran() { return get(/databases/$(database)/documents/users/$(request.auth.uid)).data.peran; }
+    function pengurus() { return request.auth != null && peran() in ['ketua', 'bendahara']; }
+    // setiap perubahan wajib disertai catatan riwayat baru
+    function tercatat() {
+      let l = /databases/$(database)/documents/log/$(request.resource.data.logId);
+      return !exists(l) && existsAfter(l) && getAfter(l).data.uid == request.auth.uid;
+    }
+    function bolehUbah() {
+      return pengurus() && tercatat() && (request.resource.data.batal == resource.data.batal || peran() == 'ketua');
+    }
+    match /users/{uid} { allow read: if request.auth != null && request.auth.uid == uid; }
+    match /penerimaan/{id} {
+      allow read: if pengurus();
+      allow create: if pengurus() && tercatat() && request.resource.data.batal == false;
+      allow update: if bolehUbah();
+    }
+    match /penyaluran/{id} {
+      allow read: if pengurus();
+      allow create: if pengurus() && tercatat() && request.resource.data.batal == false;
+      allow update: if bolehUbah();
+    }
+    match /publik_masuk/{id} { allow read: if true; allow create, update: if pengurus(); allow delete: if pengurus() && peran() == 'ketua'; }
+    match /publik_keluar/{id} { allow read: if true; allow create, update: if pengurus(); allow delete: if pengurus() && peran() == 'ketua'; }
+    match /bukti/{id} { allow read, create, update: if pengurus(); }
+    match /mustahik/{id} { allow read, create, update: if pengurus(); allow delete: if pengurus() && peran() == 'ketua'; }
+    match /log/{id} {
+      allow read: if pengurus();
+      allow create: if pengurus() && request.resource.data.uid == request.auth.uid;
+    }
+    match /pengaturan/{id} { allow read: if true; allow write: if pengurus() && peran() == 'ketua'; }
+  }
+}

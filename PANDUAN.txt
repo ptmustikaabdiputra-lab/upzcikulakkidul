@@ -1,0 +1,15 @@
+MENYAMBUNGKAN FIREBASE
+1. Buka console.firebase.google.com, lalu buat proyek baru.
+2. Authentication > Sign-in method > aktifkan Email/Password.
+3. Authentication > Users > tambah 2 akun: ketua dan bendahara. Salin UID masing-masing.
+4. Firestore Database > buat database (mode production, lokasi asia-southeast2 / Jakarta).
+5. Firestore > Data > buat koleksi "users". ID dokumen = UID akun.
+   Isi field: peran (string) = ketua   atau   bendahara
+6. Firestore > Rules > ganti semua dengan isi file firestore.rules > Publish.
+7. Project settings > Your apps > Web (</>) > salin apiKey, authDomain, projectId, appId
+   ke file firebase-config.js.
+8. Unggah ulang seluruh folder ke hosting.
+9. Jika login ditolak: Authentication > Settings > Authorized domains > tambahkan alamat hosting.
+10. Masuk sebagai ketua, buka Pengaturan, isi data, lalu Simpan.
+
+Data contoh tidak ikut pindah ke database.
