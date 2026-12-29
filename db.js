@@ -110,7 +110,8 @@ window.addEventListener('DOMContentLoaded', () => {
     if (atur.qris.length > 700000) return showToast('Gambar QRIS terlalu besar. Pakai di bawah 500 KB.', 'error');
     try { await db.doc('pengaturan/utama').set(atur); showToast('Pengaturan tersimpan untuk semua.'); } catch (e) { gagal(e); }
   };
-  dengar(db.doc('pengaturan/utama'), s => {
+  // pendengar ini tidak lewat dengar(), agar tidak ikut diputus saat status login berubah
+  db.doc('pengaturan/utama').onSnapshot(s => {
     if (!s.exists) return;
     Object.assign(atur, s.data());
     Object.keys(atur).filter(k => k.startsWith('set_')).forEach(k => $(k.replace('_', '-')).value = atur[k]);

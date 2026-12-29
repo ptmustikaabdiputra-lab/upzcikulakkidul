@@ -221,13 +221,7 @@
                 </div>
             </div>
         </header>
-<div class="no-print max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 pt-6 space-y-6">
-<div id="bayar" class="hidden bg-white p-6 rounded-3xl border border-emerald-200"></div>
-<section class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
-<h3 class="text-lg font-bold text-slate-900 mb-4">Foto Kegiatan Penyaluran</h3>
-<div id="galeri-warga" class="grid grid-cols-2 md:grid-cols-4 gap-3"></div>
-</section>
-</div>
+
 
         <!-- Konten Utama Publik -->
         <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-8 flex-1 w-full">
@@ -293,6 +287,11 @@
 <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200 dusun-rekap"></div>
 
 <nav class="bar-hp no-print"><button type="button" class="aktif" onclick="keBagian(this,'public-screen')"><i class="fas fa-home"></i>Beranda</button><button type="button"  onclick="keBagian(this,'pub-table-masuk')"><i class="fas fa-arrow-down"></i>Masuk</button><button type="button"  onclick="keBagian(this,'pub-table-keluar')"><i class="fas fa-hand-holding-heart"></i>Salur</button><button type="button"  onclick="keBagian(this,'.fitrah-hasil')"><i class="fas fa-calculator"></i>Fitrah</button><button type="button"  onclick="openLoginScreen()"><i class="fas fa-lock"></i>Pengurus</button></nav>
+<div id="bayar" class="hidden bg-white p-6 rounded-3xl border border-emerald-200"></div>
+<section class="no-print bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
+<h3 class="text-lg font-bold text-slate-900 mb-4">Foto Kegiatan Penyaluran</h3>
+<div id="galeri-warga" class="grid grid-cols-2 md:grid-cols-4 gap-3"></div>
+</section>
 <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200 saldo-dana"></div>
 <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200 cocok"></div>
 <!-- Daftar Transparansi Publik -->
@@ -764,8 +763,8 @@
 <label class="block text-xs font-medium text-gray-600">Gambar QRIS resmi<input type="file" accept="image/*" onchange="pilihQris(this)" class="block mt-1 text-sm"></label>
 <img id="atur-qris" alt="Pratinjau QRIS" class="hidden w-44"><button type="button" onclick="hapusQris()" class="text-sm text-red-600">Hapus QRIS</button>
 <div class="flex flex-wrap gap-2"><button type="button" onclick="simpanPengaturan()" class="px-4 py-2 rounded-xl bg-emerald-600 text-white text-sm font-semibold">Simpan pengaturan</button>
-<button type="button" onclick="unduhPengaturan()" class="px-4 py-2 rounded-xl border border-emerald-600 text-emerald-700 text-sm font-semibold">Unduh file untuk warga</button></div>
-<p class="text-sm text-amber-700">Agar tampil di HP warga: unduh pengaturan.json, taruh satu folder dengan index.html, lalu unggah ulang.</p>
+</div>
+<p class="text-sm text-amber-700">Cukup tekan Simpan pengaturan (akun ketua). Halaman warga otomatis ikut berubah.</p>
 </div><div class="bg-white p-6 rounded-2xl border border-gray-100 mt-4 riwayat"></div></section>
 
 <section id="view-laporan" class="page-view hidden space-y-6 fade-in">
