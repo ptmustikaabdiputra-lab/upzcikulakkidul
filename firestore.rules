@@ -24,6 +24,7 @@ service cloud.firestore {
     }
     match /publik_masuk/{id} { allow read: if true; allow create, update: if pengurus(); allow delete: if pengurus() && peran() == 'ketua'; }
     match /publik_keluar/{id} { allow read: if true; allow create, update: if pengurus(); allow delete: if pengurus() && peran() == 'ketua'; }
+    match /galeri/{id} { allow read: if true; allow create, update, delete: if pengurus(); }
     match /bukti/{id} { allow read, create, update: if pengurus(); }
     match /mustahik/{id} { allow read, create, update: if pengurus(); allow delete: if pengurus() && peran() == 'ketua'; }
     match /log/{id} {

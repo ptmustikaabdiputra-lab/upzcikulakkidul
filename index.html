@@ -221,6 +221,13 @@
                 </div>
             </div>
         </header>
+<div class="no-print max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 pt-6 space-y-6">
+<div id="bayar" class="hidden bg-white p-6 rounded-3xl border border-emerald-200"></div>
+<section class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
+<h3 class="text-lg font-bold text-slate-900 mb-4">Foto Kegiatan Penyaluran</h3>
+<div id="galeri-warga" class="grid grid-cols-2 md:grid-cols-4 gap-3"></div>
+</section>
+</div>
 
         <!-- Konten Utama Publik -->
         <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-8 flex-1 w-full">
@@ -286,7 +293,6 @@
 <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200 dusun-rekap"></div>
 
 <nav class="bar-hp no-print"><button type="button" class="aktif" onclick="keBagian(this,'public-screen')"><i class="fas fa-home"></i>Beranda</button><button type="button"  onclick="keBagian(this,'pub-table-masuk')"><i class="fas fa-arrow-down"></i>Masuk</button><button type="button"  onclick="keBagian(this,'pub-table-keluar')"><i class="fas fa-hand-holding-heart"></i>Salur</button><button type="button"  onclick="keBagian(this,'.fitrah-hasil')"><i class="fas fa-calculator"></i>Fitrah</button><button type="button"  onclick="openLoginScreen()"><i class="fas fa-lock"></i>Pengurus</button></nav>
-<div id="bayar" class="hidden bg-white p-6 rounded-3xl border border-emerald-200"></div>
 <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200 saldo-dana"></div>
 <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200 cocok"></div>
 <!-- Daftar Transparansi Publik -->
@@ -743,6 +749,15 @@
 <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 fitrah-hasil"></div></section>
 
 <section id="view-pengaturan" class="page-view hidden fade-in">
+<div class="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm space-y-3 mb-4">
+<h3 class="font-bold text-gray-800">Foto kegiatan untuk halaman warga</h3>
+<p class="text-sm text-amber-700">Foto ini bisa dilihat siapa saja. Pastikan penerima sudah mengizinkan.</p>
+<label class="block text-xs font-medium text-gray-600">Judul kegiatan<input id="g-judul" maxlength="80" class="w-full px-3 py-2 border border-gray-300 rounded-xl text-sm mt-1 bg-white"></label>
+<label class="block text-xs font-medium text-gray-600">Tanggal<input id="g-tgl" type="date" class="w-full px-3 py-2 border border-gray-300 rounded-xl text-sm mt-1 bg-white"></label>
+<label class="block text-xs font-medium text-gray-600">Foto (bisa lebih dari satu)<input id="g-foto" type="file" accept="image/*" multiple class="block mt-1 text-sm"></label>
+<button type="button" id="g-unggah" class="px-4 py-2 rounded-xl bg-emerald-600 text-white text-sm font-semibold">Unggah foto</button>
+<div id="galeri-atur" class="grid grid-cols-2 md:grid-cols-4 gap-3"></div>
+</div>
 <div class="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm space-y-4 max-w-2xl">
 <label class="block text-xs font-medium text-gray-600">Nama ketua UPZ<input id="atur-ketua" class="w-full px-3 py-2 border border-gray-300 rounded-xl text-sm mt-1" ></label><label class="block text-xs font-medium text-gray-600">Nama bendahara<input id="atur-bendahara" class="w-full px-3 py-2 border border-gray-300 rounded-xl text-sm mt-1" ></label><label class="block text-xs font-medium text-gray-600">No. WhatsApp bendahara<input id="atur-wa" class="w-full px-3 py-2 border border-gray-300 rounded-xl text-sm mt-1" inputmode="tel" placeholder="08..."></label>
 <label class="block text-xs font-medium text-gray-600">Nama bank<input id="atur-bank" class="w-full px-3 py-2 border border-gray-300 rounded-xl text-sm mt-1" ></label><label class="block text-xs font-medium text-gray-600">No. rekening UPZ<input id="atur-rekening" class="w-full px-3 py-2 border border-gray-300 rounded-xl text-sm mt-1" inputmode="numeric"></label><label class="block text-xs font-medium text-gray-600">Rekening atas nama<input id="atur-atasnama" class="w-full px-3 py-2 border border-gray-300 rounded-xl text-sm mt-1" ></label>
@@ -1557,5 +1572,7 @@
 <script src="demo.js"></script>
 <script src="db.js"></script>
 <script src="pelengkap.js"></script>
+<dialog id="g-layar" class="rounded-2xl p-3 max-w-[95vw] backdrop:bg-black/70"><form method="dialog" class="text-right mb-2"><button class="px-3 py-1 text-sm font-semibold">Tutup</button></form><img alt="" class="max-h-[75vh] max-w-full"></dialog>
+<script src="galeri.js"></script>
 </body>
 </html>
