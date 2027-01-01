@@ -155,6 +155,88 @@
   #sidebar{background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%20600%20180%27%20width%3D%27600%27%20height%3D%27180%27%3E%3Cg%20fill%3D%27white%27%20fill-opacity%3D%27.13%27%3E%3Cpath%20d%3D%27M150%20180V62h-4v-7h4V40q0-12%208-22q8%2010%208%2022v15h4v7h-4v118z%27/%3E%3Cpath%20d%3D%27M434%20180V62h-4v-7h4V40q0-12%208-22q8%2010%208%2022v15h4v7h-4v118z%27/%3E%3Cpath%20d%3D%27M192%20180V128h4.56C186.3%20101.4%20222.4%2099.5%20230%2080.5C237.6%2099.5%20273.7%20101.4%20263.44%20128H268V180z%27/%3E%3Cpath%20d%3D%27M332%20180V128h4.56C326.3%20101.4%20362.4%2099.5%20370%2080.5C377.6%2099.5%20413.7%20101.4%20403.44%20128H408V180z%27/%3E%3Cpath%20d%3D%27M238%20180V112h7.4399999999999995C228.7%2068.6%20287.6%2065.5%20300%2034.5C312.4%2065.5%20371.3%2068.6%20354.56%20112H362V180z%27/%3E%3Cpath%20d%3D%27M0%20180v-14q30-26%2060%200q30-26%2060%200v14zM480%20180v-14q30-26%2060%200q30-26%2060%200v14z%27/%3E%3C/g%3E%3Cpath%20d%3D%27M303%2019a7%207%200%201%200%205%2011a6%206%200%201%201-5-11z%27%20fill%3D%27%23e0aa3e%27/%3E%3C/svg%3E") center bottom 140px/330px auto no-repeat,url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2796%27%20height%3D%2796%27%20fill%3D%27none%27%20stroke%3D%27white%27%20stroke-opacity%3D%27.13%27%20stroke-width%3D%271.3%27%3E%3Cpath%20d%3D%27M28%2028h40v40H28zM48%2019.7%2076.3%2048%2048%2076.3%2019.7%2048zM0%2048h19.7M76.3%2048H96M48%200v19.7M48%2076.3V96%27/%3E%3Ccircle%20cx%3D%2748%27%20cy%3D%2748%27%20r%3D%279%27/%3E%3Ccircle%20cx%3D%270%27%20cy%3D%270%27%20r%3D%279%27/%3E%3Ccircle%20cx%3D%2796%27%20cy%3D%270%27%20r%3D%279%27/%3E%3Ccircle%20cx%3D%270%27%20cy%3D%2796%27%20r%3D%279%27/%3E%3Ccircle%20cx%3D%2796%27%20cy%3D%2796%27%20r%3D%279%27/%3E%3C/svg%3E") 0 0/96px 96px,linear-gradient(180deg,#063d2e,#04291f)}
   @media print{#main-app .main-content{background:#fff}}
 </style>
+<style id="beranda-baru">
+#public-screen>header.upz-hero{padding:0!important;min-height:410px;display:flex;align-items:center;background-color:#07513d;background-image:linear-gradient(90deg,rgba(3,48,37,.96) 0%,rgba(3,62,46,.86) 30%,rgba(3,62,46,.36) 58%,rgba(3,62,46,.02) 100%),url("masjid-hero.png")!important;background-size:cover!important;background-position:center!important;background-repeat:no-repeat!important;border-bottom:4px solid #d9ad57}
+#public-screen>header.upz-hero:after{display:none}
+.upz-hero-inner{width:min(1280px,100%);margin:auto;padding:48px 24px 68px}
+.upz-intro{max-width:590px;color:white}
+.upz-eyebrow{display:inline-block;border:1px solid #e5c67b88;background:#063d2e99;border-radius:30px;padding:7px 14px;color:#ffe4a3;font-size:12px;font-weight:700;letter-spacing:.09em}
+#public-screen .upz-intro h2{color:#fff;font-size:clamp(32px,4.5vw,60px);line-height:1.08;margin:16px 0;font-weight:800;text-shadow:0 2px 12px #063d2e55}
+.upz-intro p{color:#e1f4eb;max-width:480px;font-size:16px;line-height:1.6}
+.upz-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.upz-actions button{border-radius:14px;padding:13px 20px;font-weight:700;cursor:pointer}
+.upz-primary{background:#f1c66c;color:#173c2c;border:1px solid #f1c66c}
+.upz-secondary{background:#ffffff20;color:white;border:1px solid #ffffffaa}
+.upz-actions button:hover{filter:brightness(1.08)}
+#public-screen main>.-mt-12{position:relative;margin-top:0}
+#public-screen #bayar{scroll-margin-top:80px}
+@media(max-width:767px){
+#public-screen>header.upz-hero{min-height:390px;background-position:63% center!important;background-image:linear-gradient(90deg,rgba(3,48,37,.92),rgba(3,62,46,.58) 70%,rgba(3,62,46,.26)),url("masjid-hero.png")!important}
+.upz-hero-inner{padding:32px 18px}
+.upz-intro p{font-size:14px}
+.upz-actions button{padding:12px 14px;font-size:13px}
+}
+@media print{#public-screen>header.upz-hero{background:white!important;min-height:0}}
+</style>
+<script>
+function bukaInfakPublik(){
+ const el=document.getElementById('bayar');
+ if(el){el.classList.remove('hidden'); el.style.display='block'; el.scrollIntoView({behavior:'smooth',block:'center'});}
+}
+</script>
+<style id="upz-home-clean">
+#public-screen{background:#eef8f3!important}
+#public-screen nav{position:relative!important;top:auto!important}
+.upz-nav-actions{display:flex;align-items:center;gap:10px}
+#public-screen #pasang{display:inline-flex!important;position:static!important;align-items:center;justify-content:center;width:42px;height:42px;border-radius:13px;background:#e1f4e9;color:#065f46;font-size:21px;border:1px solid #b5dfca;cursor:pointer}
+#public-recap{order:0;background:#eef8f3}
+#public-recap .grid{margin:0!important;grid-template-columns:repeat(4,minmax(0,1fr))!important}
+#public-recap .grid>div{border:1px solid #d5e9df;min-height:110px;padding:16px;box-shadow:0 3px 12px #064e3b0d}
+#public-screen>header.upz-hero{min-height:480px;background-image:linear-gradient(90deg,rgba(3,48,37,.92),rgba(3,62,46,.65) 34%,rgba(3,62,46,.05) 75%),url('masjid-hero.png')!important}
+#public-screen>main{padding:0!important;margin:0 auto!important;display:contents}
+#public-screen>main>*:not(#bayar){display:none!important}
+#public-screen #bayar{margin:16px auto;width:min(900px,94%);scroll-margin-top:20px}
+#public-screen>footer{display:none!important}
+#public-screen .upz-secondary{display:none}
+@media(max-width:767px){#public-recap .grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:8px}#public-recap .grid>div{padding:10px;gap:6px;min-height:90px;flex-wrap:wrap}#public-recap .grid>div>div:first-child{width:30px;height:30px;font-size:15px}#public-recap h3{font-size:16px}#public-screen>header.upz-hero{min-height:380px;background-position:65% center!important;background-image:linear-gradient(90deg,rgba(3,48,37,.9),rgba(3,62,46,.5) 60%,rgba(3,62,46,.12)),url('masjid-hero.png')!important}#public-screen nav .h-16{height:auto;min-height:60px;gap:5px}#public-screen nav button{font-size:11px;padding:8px} }
+</style>
+<style id="rekap-menyatu">
+/* ringkasan dana menyatu dengan bagian bawah gambar santunan */
+#public-screen>header.upz-hero{flex-direction:column;align-items:stretch;justify-content:flex-end;min-height:clamp(560px,46vw,780px);background-position:center 45%!important;background-size:cover!important;background-repeat:no-repeat}
+#public-screen>header.upz-hero .upz-hero-inner{flex:1;display:flex;align-items:center;padding-top:32px;padding-bottom:32px}
+#public-screen #public-recap{position:relative;width:100%;max-width:1328px;margin:0 auto;padding:0 24px 24px;background:none}
+#public-screen #public-recap .grid{gap:0!important;background:rgba(255,255,255,.94);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid #ffffffb3;border-top:4px solid #e0aa3e;border-radius:22px;box-shadow:0 22px 44px -20px rgba(3,40,30,.65);overflow:hidden}
+#public-screen #public-recap .grid>div{background:none;border:0;border-radius:0;box-shadow:none;min-width:0;min-height:104px;padding:18px 22px}
+#public-screen #public-recap .grid>div+div{border-left:1px solid #d5e4dc}
+#public-screen #public-recap .grid>div>div:first-child{flex:none}
+#public-screen #public-recap h3{font-size:1.35rem;font-weight:800;color:#063d2e;font-variant-numeric:tabular-nums;line-height:1.3}
+@media(max-width:1023px){
+ #public-screen #public-recap .grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+ #public-screen #public-recap .grid>div:nth-child(3){border-left:0}
+ #public-screen #public-recap .grid>div:nth-child(n+3){border-top:1px solid #d5e4dc}
+}
+@media(max-width:767px){
+ #public-screen>header.upz-hero{min-height:0}
+ #public-screen>header.upz-hero .upz-hero-inner{min-height:360px}
+ #public-screen #public-recap{padding:0 12px 14px}
+ #public-screen #public-recap .grid>div{padding:12px;gap:8px;flex-wrap:nowrap;align-items:flex-start}
+ #public-screen #public-recap h3{font-size:1.05rem}
+ #public-screen #public-recap p{font-size:11px;line-height:1.35}
+}
+@media print{#public-screen #public-recap .grid{box-shadow:none;border:1px solid #ccc}}
+</style>
+<style id="pas-satu-layar">
+/* laptop/PC: navbar + gambar + ringkasan pas satu layar */
+@media screen and (min-width:768px){
+ #public-screen>header.upz-hero{min-height:calc(100vh - 66px);min-height:calc(100dvh - 66px)}
+ #public-screen>header.upz-hero .upz-hero-inner{min-height:0;padding-top:clamp(12px,3vh,32px);padding-bottom:clamp(12px,3vh,32px)}
+ #public-screen .upz-intro h2{font-size:clamp(30px,min(4.2vw,7.4vh),60px);margin:clamp(8px,1.8vh,16px) 0}
+ #public-screen .upz-intro p{font-size:clamp(13px,2.1vh,16px)}
+ #public-screen .upz-actions{margin-top:clamp(10px,2.4vh,22px)}
+ #public-screen #public-recap{padding-bottom:clamp(10px,2.4vh,24px)}
+ #public-screen #public-recap .grid>div{min-height:0;padding:clamp(10px,2vh,18px) 18px}
+}
+</style>
 </head>
 <body class="text-gray-800 antialiased">
 
@@ -193,39 +275,29 @@
                     <img data-logo="h" alt="Logo UPZ Unit Pengumpul Zakat" class="h-9 sm:h-11 w-auto object-contain">
                     <div class="hidden sm:block border-l border-slate-200 pl-3">
                         <h1 class="font-bold text-slate-800 text-sm leading-tight">UPZ DESA CIKULAK KIDUL</h1>
-                        <p class="text-[11px] text-slate-500">Portal Transparansi Zakat, Infaq & Sedekah</p>
+                        <p class="text-[11px] text-slate-500">Halaman Warga · Transparansi Zakat, Infak & Sedekah</p>
                     </div>
                 </div>
-                <button onclick="openLoginScreen()" class="bg-emerald-600 hover:bg-emerald-700 text-white text-xs sm:text-sm font-semibold px-4 py-2 rounded-xl shadow-sm transition flex items-center gap-2">
+                <div class="upz-nav-actions"><button type="button" id="pasang" onclick="pasangAplikasi()" title="Instal aplikasi di HP" aria-label="Instal aplikasi di HP"><i class="fas fa-mobile-alt"></i></button><button onclick="openLoginScreen()" class="bg-emerald-600 hover:bg-emerald-700 text-white text-xs sm:text-sm font-semibold px-4 py-2 rounded-xl shadow-sm transition flex items-center gap-2">
                     <i class="fas fa-lock"></i> <span>Login Pengurus</span>
-                </button>
+                </button></div>
             </div>
         </nav>
 
-        <!-- Hero Section -->
-        <header class="bg-gradient-to-br from-emerald-800 via-emerald-700 to-teal-800 text-white py-12 px-4 sm:px-6 lg:px-8">
-            <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6">
-                <div class="max-w-2xl text-center md:text-left">
-                    <span class="inline-block px-3 py-1 bg-white/15 backdrop-blur-sm rounded-full text-xs font-medium text-emerald-100 mb-3 border border-white/20">
-                        <i class="fas fa-shield-alt mr-1"></i> Laporan Keuangan Terbuka & Real-Time
-                    </span>
-                    <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight mb-3">Amanah, Transparan & Tepat Sasaran</h2>
-                    <p class="text-emerald-100 text-sm sm:text-base leading-relaxed">
-                        Halaman ini disediakan khusus bagi seluruh warga Desa Cikulak Kidul, Kec. Waled, Kab. Cirebon untuk memantau arus pemasukan dan penyaluran dana Zakat, Infaq, serta Sedekah secara langsung.
-                    </p>
-                </div>
-                <div class="bg-white/10 backdrop-blur-md border border-white/20 p-5 rounded-2xl text-center min-w-[240px]">
-                    <p class="text-xs text-emerald-200 uppercase tracking-wider font-semibold">Saldo Kas Saat Ini</p>
-                    <p id="pub-saldo-hero" class="text-2xl sm:text-3xl font-extrabold text-white mt-1">Rp 0</p>
-                    <p class="text-[11px] text-emerald-200 mt-2"><i class="far fa-clock mr-1"></i> Diperbarui otomatis</p>
-                    <p class="text-xs text-white font-semibold mt-2"><span id="pub-tanggal"></span><br><span id="pub-jam"></span></p>
-                </div>
+        <!-- Hero publik: identitas dan akses cepat -->
+        <header class="upz-hero">
+          <div class="upz-hero-inner">
+            <div class="upz-intro">
+              <span class="upz-eyebrow">✦ UPZ DESA CIKULAK KIDUL</span>
+              <h2>Berbagi Kebaikan,<br>Menebar Keberkahan</h2>
+              <p>Salurkan infak dan sedekah, serta pantau laporan pemasukan dan penyaluran dana secara transparan.</p>
+              <div class="upz-actions">
+                <button type="button" class="upz-primary" onclick="bukaInfakPublik()"><i class="fas fa-hand-holding-heart"></i> Infak &amp; Sedekah</button>
+                <button type="button" class="upz-secondary" onclick="openLoginScreen()"><i class="fas fa-lock"></i> Login Pengurus</button>
+              </div>
             </div>
-        </header>
-
-
-        <!-- Konten Utama Publik -->
-        <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-8 flex-1 w-full">
+          </div>
+        <div id="public-recap" class="max-w-7xl mx-auto w-full px-4 py-4">
             <!-- Kartu Ringkasan -->
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 -mt-12">
                 <div class="bg-white p-5 rounded-2xl shadow-md border border-slate-100 flex items-center gap-4">
@@ -268,6 +340,10 @@
                 </div>
             </div>
 
+        </div>
+        </header>
+        <!-- Konten Utama Publik -->
+        <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-8 flex-1 w-full">
             <!-- Grafik Publik -->
             <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
                 <div class="lg:col-span-2 bg-white p-6 rounded-2xl shadow-sm border border-slate-100">
@@ -287,7 +363,7 @@
             <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200 fitrah-hasil"></div>
 <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200 dusun-rekap"></div>
 
-<nav class="bar-hp no-print"><button type="button" class="aktif" onclick="keBagian(this,'public-screen')"><i class="fas fa-home"></i>Beranda</button><button type="button"  onclick="keBagian(this,'pub-table-masuk')"><i class="fas fa-arrow-down"></i>Masuk</button><button type="button"  onclick="keBagian(this,'pub-table-keluar')"><i class="fas fa-hand-holding-heart"></i>Salur</button><button type="button"  onclick="keBagian(this,'.fitrah-hasil')"><i class="fas fa-calculator"></i>Fitrah</button><button type="button"  onclick="openLoginScreen()"><i class="fas fa-lock"></i>Pengurus</button></nav>
+
 <div id="bayar" class="hidden bg-white p-6 rounded-3xl border border-emerald-200"></div>
 <section class="no-print bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
 <h3 class="text-lg font-bold text-slate-900 mb-4">Foto Kegiatan Penyaluran</h3>
@@ -330,7 +406,7 @@
                 <div class="mt-3 pt-3 border-t border-slate-100 w-full flex flex-col sm:flex-row items-center justify-center gap-2 text-[11px] text-slate-400">
                     <span class="inline-flex items-center overflow-hidden rounded-md border border-emerald-700 font-semibold tracking-wide"><span class="px-2 py-0.5 bg-emerald-700 text-white">UPZ</span><span class="px-2 py-0.5 text-emerald-800">v.2.0</span></span>
                     <span class="hidden sm:inline">•</span>
-                    <span>&copy; <span id="tahun-ini">2026</span> UPZ Desa Cikulak Kidul. Amanah, Transparan &amp; Akuntabel.</span>
+                    <span>&copy; 2026 UPZ Desa Cikulak Kidul. Amanah, Transparan &amp; Akuntabel.</span>
                 </div>
             </div>
         </footer>
@@ -485,7 +561,7 @@
                 </div>
                 <div class="flex items-center gap-2 text-sm text-gray-600 bg-white px-4 py-2 rounded-xl shadow-sm border border-gray-100">
                     <i class="far fa-calendar-alt text-emerald-600"></i>
-                    <span id="current-date"></span>
+                    <span id="current-date">Senin, 28 Desember 2026</span>
                 </div>
             </header>
 
@@ -832,7 +908,7 @@
                             <p class="font-bold underline">( <span data-set="ketua">H. Abdul Rohman</span> )</p>
                         </div>
                         <div>
-                            <p>Cikulak Kidul, <span id="lap-tgl-ttd"></span></p>
+                            <p>Cikulak Kidul, <span id="lap-tgl-ttd">28 Desember 2026</span></p>
                             <p class="font-semibold mb-16">Bendahara UPZ</p>
                             <p class="font-bold underline">( <span data-set="bendahara">Siti Fatimah</span> )</p>
                         </div>
@@ -970,9 +1046,10 @@
             const gambar = /^data:image\//.test(atur.qris) ? atur.qris : '';
             const el = document.getElementById('bayar');
             el.classList.toggle('hidden', !(atur.rekening || gambar || atur.wa));
-            el.innerHTML = `<h3 class="text-lg font-bold text-slate-900">Bayar Zakat, Infaq & Sedekah</h3>
+            el.innerHTML = `<h3 class="text-lg font-bold text-slate-900">Rekening Infak & Sedekah</h3>
                 <p class="text-sm text-slate-600 mb-4">Setelah transfer, kirim bukti ke bendahara agar tercatat.</p>
                 <div class="flex flex-wrap gap-6 items-start">
+                ${!atur.rekening && !gambar ? `<p>Rekening belum diatur. Silakan hubungi pengurus UPZ.</p>` : ''}
                 ${atur.rekening ? `<div><p class="text-sm text-slate-600">${aman(atur.bank)} a.n. ${aman(atur.atasnama)}</p><p class="text-2xl font-bold text-slate-900">${aman(atur.rekening)}</p><button type="button" onclick="salinRekening()" class="mt-2 px-4 py-2 rounded-xl border border-emerald-600 text-emerald-700 text-sm font-semibold">Salin nomor</button></div>` : ''}
                 ${gambar ? `<div class="text-center"><img src="${aman(gambar)}" alt="QRIS UPZ" class="w-52 rounded-xl border"><p class="text-xs text-slate-500 mt-1">Pastikan nama penerima sesuai sebelum membayar</p></div>` : ''}
                 <div class="text-sm text-slate-700"><p>Ketua: <b>${aman(atur.ketua)}</b></p><p>Bendahara: <b>${aman(atur.bendahara)}</b></p>
@@ -1455,7 +1532,7 @@
         }
 
         function setDefaultDates() {
-            const today = new Date().toLocaleDateString('en-CA', { timeZone: 'Asia/Jakarta' });
+            const today = new Date().toISOString().split('T')[0];
             document.getElementById('in-tgl').value = today;
             document.getElementById('out-tgl').value = today;
         }
@@ -1536,27 +1613,12 @@
             updatePublicView();
         }
 
-        // ==================== TANGGAL & JAM REALTIME (WIB) ====================
-        function perbaruiWaktu() {
-            const kini = new Date();
-            const tulis = (id, teks) => { const el = document.getElementById(id); if (el && el.textContent !== teks) el.textContent = teks; };
-            const format = opsi => kini.toLocaleString('id-ID', { timeZone: 'Asia/Jakarta', ...opsi });
-            const tanggal = { day: 'numeric', month: 'long', year: 'numeric' };
-            tulis('pub-tanggal', format({ weekday: 'long', ...tanggal }));
-            tulis('current-date', format({ weekday: 'long', ...tanggal }));
-            tulis('lap-tgl-ttd', format(tanggal));
-            tulis('pub-jam', format({ hour: '2-digit', minute: '2-digit', second: '2-digit' }) + ' WIB');
-            tulis('tahun-ini', format({ year: 'numeric' }));
-        }
-
         // Inisialisasi Halaman Warga saat pertama kali dibuka
         window.addEventListener('DOMContentLoaded', () => {
-            perbaruiWaktu();
-            setInterval(perbaruiWaktu, 1000);
             updatePublicView();
         });
     </script>
-<button id="pasang" type="button" onclick="pasangAplikasi()" class="no-print px-4 py-3 rounded-full bg-amber-400 text-slate-900 text-sm font-bold shadow-lg"><i class="fas fa-download mr-2"></i>Pasang aplikasi</button>
+
 <script>
   let ajakan = null;
   const tombolPasang = document.getElementById('pasang');
@@ -1564,9 +1626,9 @@
   const iphone = /iphone|ipad|ipod/i.test(navigator.userAgent);
   if (iphone && !terpasang) tombolPasang.style.display = 'block';
   window.addEventListener('beforeinstallprompt', e => { e.preventDefault(); ajakan = e; tombolPasang.style.display = 'block'; });
-  window.addEventListener('appinstalled', () => tombolPasang.style.display = 'none');
+  window.addEventListener('appinstalled', () => { tombolPasang.hidden = true; });
   async function pasangAplikasi() {
-    if (!ajakan) return showToast('Di Safari: tekan tombol Bagikan, lalu Tambah ke Layar Utama.');
+    if (!ajakan) return alert('Untuk memasang aplikasi: buka menu browser, lalu pilih Instal aplikasi atau Tambahkan ke layar utama. Di iPhone gunakan Bagikan > Tambahkan ke Layar Utama.');
     ajakan.prompt(); await ajakan.userChoice; ajakan = null; tombolPasang.style.display = 'none';
   }
   function tandai(b) { b.parentElement.querySelectorAll('button').forEach(x => x.classList.toggle('aktif', x === b)); }
